@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-25T13:00:42Z",
-  "checked_at_uae": "2026-12-25 17:00:42 UAE",
+  "checked_at_utc": "2026-12-25T19:33:25Z",
+  "checked_at_uae": "2026-12-25 23:33:25 UAE",
   "all_passed": false,
   "results": [
     {
@@ -9,7 +9,7 @@
       "ok": false,
       "status_code": 403,
       "final_url": "https://www.shory.com/home-insurance/partner/dld",
-      "response_time_ms": 6278,
+      "response_time_ms": 6110,
       "title": "",
       "h1": "",
       "issues": [
@@ -29,7 +29,7 @@
       "ok": false,
       "status_code": 403,
       "final_url": "https://www.shory.com/vehicle-insurance/generate-quotes",
-      "response_time_ms": 6339,
+      "response_time_ms": 6347,
       "title": "",
       "h1": "",
       "issues": [
@@ -49,7 +49,7 @@
       "ok": false,
       "status_code": 403,
       "final_url": "https://www.shory.com/home-insurance/quote/iw66MPEJzNP-knqeS-PkHA/basic-info",
-      "response_time_ms": 6797,
+      "response_time_ms": 6113,
       "title": "",
       "h1": "",
       "issues": [
